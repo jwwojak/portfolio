@@ -15,7 +15,7 @@ description: "Resume and contact information."
 
 </div>
 
-[:fontawesome-regular-file-pdf: Download Resume](assets/pdf/Joe_Wojak_Resume.pdf){.md-button .md-button--primary target="_blank" style="padding:4px 12px;font-size:0.8rem;"}
+[:fontawesome-regular-file-pdf: Download Resume](assets/pdf/Joe_Wojak_Technical_Writer.pdf){.md-button .md-button--primary target="_blank" style="padding:4px 12px;font-size:0.8rem;"}
 
 <style>
   /* For mobile optimization */
@@ -56,7 +56,7 @@ Senior Technical Writer specializing in documentation for robotics and AdTech Sa
 ## Core Competencies & Technical Toolkit
 
 * **Docs-as-Code & Strategy:** GitHub, GitHub Actions, MkDocs (Material Theme), Sphinx, Information Architecture, Version Control Strategy, YAML, Markdown.
-* **Specialized Content & APIs:** Python API Maintenance, REST APIs, G-code Hardware Logic, PCBA Specifications, Service & Maintenance Manuals, AdTech Architecture, Laboratory Automation.
+* **Specialized Content & APIs:** Python API Maintenance, REST APIs, G-code Hardware Logic, PCBA Specifications, Safety Data Sheets (SDS), Regulatory Compliance, Service & Maintenance Manuals, AdTech Architecture, Laboratory Automation.
 * **Authoring & Tooling:** DITA (XMetaL, Oxygen), Confluence, JIRA, HTML, Figma, draw.io.
 
 ---
@@ -71,12 +71,12 @@ Senior Technical Writer | February 2023–Present
 * Engineered a migration from legacy manual workflows to a Docs-as-Code framework using MkDocs and GitHub, integrating writing directly into engineering sprint cycles.
 * Reduced publication latency from weeks to hours, enabling on-demand releases for robotics platforms and hardware modules.
 
-**Created Instruction & Field Service Manuals**
+**Instruction, Field Service & Compliance Documentation**
 
-* Authored high-fidelity user and field service manuals for flagship automated liquid-handling platforms, including the 150-page [Flex Instruction Manual](https://docs.opentrons.com/flex/) and 130-page [OT-2 Instruction Manual](https://docs.opentrons.com/ot-2/).
-* Developed preventative maintenance guides detailing PCBA specifications, electrical protocols, and hardware replacement procedures, while managing printed and [online documentation for robotics modules](https://docs.opentrons.com/modules/).
+* Created user and field service manuals for flagship automated liquid-handling platforms, including the 150-page [Flex Instruction Manual](https://docs.opentrons.com/flex/) and 130-page [OT-2 Instruction Manual](https://docs.opentrons.com/ot-2/).
+* Developed preventative maintenance guides detailing PCBA specifications, electrical protocols, and hardware replacement procedures, alongside Safety Data Sheets (SDS) and regulatory compliance documentation for [robotics modules](https://docs.opentrons.com/modules/).
 
-**Technical Reference Maintenance & G-code Transparency**
+**Technical Reference & G-code Transparency**
 
 * Maintained user-facing Python API documentation to stay aligned with ongoing laboratory automation updates.
 * Analyzed internal Git repositories to surface low-level G-code hardware protocols, turning complex machine logic into public reference guides for custom automation.
