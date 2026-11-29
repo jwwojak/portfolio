@@ -51,7 +51,6 @@ nav:
       # - Confidence Scores & Report Results: writing-samples/confidence-scores.md
 
 not_in_nav: |
-  writing-samples/fsg-1.md
   writing-samples/api-docs.md
   writing-samples/budget-updates.md
   writing-samples/budget-distribution.md
