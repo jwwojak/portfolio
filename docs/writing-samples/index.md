@@ -88,8 +88,6 @@ Anonymized excerpts from internal field service manuals written for certified te
 
 </div>
 
----
-
 ## :material-server-network: Ad tech documentation
 
 These are older AdTech writing samples that explain budget distribution, campaign performance, and device identity in an ad-serving system.
