@@ -44,14 +44,14 @@ nav:
   - Writing Samples:
       - Overview: writing-samples/index.md
       # - Labeling Liquids in Wells: writing-samples/api-docs.md
-      # - Module 1 Retrofit Guide: writing-samples/fsg-1.md
+      # - Circuit Board Retrofit Guide: writing-samples/fsg-1.md
+      # - Window Panels Retrofit Guide: writing-samples/fsg-2.md
       # - Budget Distribution & Update Cycles: writing-samples/budget-updates.md
       # - Data Center Budget Distribution: writing-samples/budget-distribution.md
       # - Fix Delivery Delays With Budget Update: writing-samples/budget-delay.md
       # - Confidence Scores & Report Results: writing-samples/confidence-scores.md
 
 not_in_nav: |
-  writing-samples/fsg-1.md
   writing-samples/api-docs.md
   writing-samples/budget-updates.md
   writing-samples/budget-distribution.md

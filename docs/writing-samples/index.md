@@ -12,7 +12,7 @@ Writing samples and technical documentation for robotics and AdTech platforms.
 
 ## :material-robot: Hardware documentation
 
-Instruction manuals for liquid handling robots. These manuals feature my work as a contributing writer (Flex) primary author (OT-2).
+Instruction manuals for liquid handling robots. These manuals feature my work as a contributing writer (Flex) and primary author (OT-2).
 
 <div class="grid cards" markdown>
 
@@ -45,7 +45,7 @@ The Vacuum Module API samples are a reference for scientists who want to write t
 <div class="grid cards" markdown>
 
 -   ![Vacuum module HERO cover](../images/vacuum-module-cover.png)
-    __Vacuum Moudle API Documentation__
+    __Vacuum Module API Documentation__
 
     ---
     Featured sections:
@@ -61,6 +61,30 @@ The Vacuum Module API samples are a reference for scientists who want to write t
 
     [Thermocycler G-code Concepts :material-open-in-new:](https://docs.opentrons.com/thermocycler/g-code-concepts/)  
     [Thermocycler G-code Commands :material-open-in-new:](https://docs.opentrons.com/thermocycler/g-codes/)
+
+</div>
+
+## :material-tools: Service manuals
+
+Anonymized excerpts from internal field service manuals written for certified technicians. Proprietary names, part numbers, and PCB diagrams have been removed to protect intellectual property while preserving the safety logic, schematics, and procedures.
+
+<div class="grid cards" markdown>
+
+-   __Circuit Board Retrofit Guide__
+
+    ---
+
+    Excerpted from a field service guide for retrofitting legacy systems with a new physical safety interlock circuit. Includes an ASCII schematic, PCBA identification table, and installation instructions.
+
+    [Read Excerpt :octicons-arrow-right-24:](fsg-1.md)
+
+-   __UV Window Panel Upgrade Guide__
+
+    ---
+
+    Excerpted from a field service guide for upgrading to UV-blocking polycarbonate window panels. Includes an ASCII schematic, panel identification table, and installation instructions.
+
+    [Read Excerpt :octicons-arrow-right-24:](fsg-2.md)
 
 </div>
 
