@@ -1,5 +1,5 @@
 ---
-title: "Module 1 Retrofit Guide"
+title: "Circuit Board Retrofit Guide"
 description: "Anonymized excerpt from a field service upgrade guide."
 ---
 
