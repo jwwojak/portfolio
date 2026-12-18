@@ -50,8 +50,8 @@ The Vacuum Module API samples are a reference for scientists who want to write t
     ---
     Featured sections:
 
-    [Vacuum Module API Methods :material-open-in-new:](https://sandbox.docs.opentrons.com/docs-release-10.2.0/python-api/modules/vacuum/)  
-    [Vacuum Module API Docstrings :material-open-in-new:](https://sandbox.docs.opentrons.com/docs-release-10.2.0/python-api/reference/vacuum/)
+    [Vacuum Module API Methods :material-open-in-new:](https://docs.opentrons.com/python-api/modules/vacuum/)  
+    [Vacuum Module API Docstrings :material-open-in-new:](https://docs.opentrons.com/python-api/reference/vacuum/#opentrons.protocol_api.VacuumModuleContext)
 
 -   ![Thermocycler HERO cover](../images/thermocycler-hero-cover.png)
     __Thermocycler G-Codes Documentation__
