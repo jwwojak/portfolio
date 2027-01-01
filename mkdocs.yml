@@ -4,6 +4,7 @@ site_name: Joe Wojak | Technical Writer & Docs-as-Code Specialist
 theme:
   name: material
   palette:
+    primary: black
     accent: deep orange
   custom_dir: overrides
   icon:
