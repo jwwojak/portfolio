@@ -51,6 +51,7 @@ nav:
       # - Data Center Budget Distribution: writing-samples/budget-distribution.md
       # - Fix Delivery Delays With Budget Update: writing-samples/budget-delay.md
       # - Confidence Scores & Report Results: writing-samples/confidence-scores.md
+      # - CAD-to-Illustration Pipeline: writing-samples/cad-to-illustration.md
 
 not_in_nav: |
   writing-samples/api-docs.md
@@ -58,8 +59,11 @@ not_in_nav: |
   writing-samples/budget-distribution.md
   writing-samples/budget-delay.md
   writing-samples/confidence-scores.md
+  writing-samples/cad-to-illustration.md
+  writing-samples/fsg-1.md
+  writing-samples/fsg-2.md
 
-copyright: Copyright &copy; 2026 Joe Wojak
+copyright: Copyright &copy; 2027 Joe Wojak
 
 markdown_extensions:
   - def_list

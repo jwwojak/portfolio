@@ -12,7 +12,7 @@ Writing samples and technical documentation for robotics and AdTech platforms.
 
 ## :material-robot: Hardware documentation
 
-Instruction manuals for liquid handling robots. These manuals feature my work as a contributing writer (Flex) and primary author (OT-2).
+Instruction manuals for the Opentrons Flex and OT-2 liquid handling robots. These manuals feature my work as a contributing writer and primary author.
 
 <div class="grid cards" markdown>
 
@@ -90,7 +90,7 @@ Anonymized excerpts from internal field service manuals written for certified te
 
 ## :material-server-network: Ad tech documentation
 
-These are older AdTech writing samples that explain budget distribution, campaign performance, and device identity in an ad-serving system.
+These are AdTech writing samples that explain budget distribution, campaign performance, and device identity in an ad-serving system.
 
 <div class="grid cards" markdown>
 
@@ -128,4 +128,18 @@ These are older AdTech writing samples that explain budget distribution, campaig
 
 </div>
 
----
+## :material-auto-fix: AI workflows
+
+Examples of AI-assisted workflows developed for technical illustration and documentation production.
+
+<div class="grid cards" style="max-width: 50%;" markdown>
+
+-   __CAD to Documentation Pipeline__
+
+    ---
+
+    Built an image workflow using Nano Banana to convert CAD files into 3D renders, grayscale images, and technical line drawings for product manuals.
+    
+    [See Example :octicons-arrow-right-24:](cad-to-illustration.md)
+
+</div>
