@@ -1,4 +1,4 @@
-# Technical Writing Portfolio
+## Technical Writing Portfolio
 
 Source repository for my writing portfolio and resume. It is built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/). 
 
