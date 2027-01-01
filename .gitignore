@@ -15,3 +15,6 @@ venv/
 
 # Ignore this filename anywhere in the repo
 "Stacker HEPA retrofit kit guide.pdf"
+
+# MkDocs plugin cache
+.cache/
